@@ -14,7 +14,7 @@ Vision for Motorsport and Automotive Excellence
 
 RevTech envisions a world where technology and innovation continuously raise the bar for speed, safety, and sustainability in motorsports and performance driving. They’re dedicated to providing solutions that not only give competitive advantages to professionals but also make high-performance technology accessible to the wider automotive community. By harnessing the power of data and AI, RevTech aims to empower drivers, engineers, and enthusiasts to unlock new levels of performance, precision, and passion for the open road and the racetrack alike.
 
-Apache license: https://www.apache.org/licenses/LICENSE-2.0.html
+Apache License: https://www.apache.org/licenses/LICENSE-2.0.html
 
 I chose the apache license because it can help with legal disputes do the the specification of the license. The apache license also can bring on organizations who are more interested in software patents or patent trolls.
 
